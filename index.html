@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보 처리방침 · Privacy Policy - 통다 (Tongda)</title>
+    <title>개인정보 처리방침 · Privacy Policy · プライバシーポリシー - 통다 (Tongda)</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -52,6 +52,7 @@
     <div class="lang-toggle">
         <button id="btn-ko" class="active" onclick="setLang('ko')">한국어</button>
         <button id="btn-en" onclick="setLang('en')">English</button>
+        <button id="btn-ja" onclick="setLang('ja')">日本語</button>
     </div>
 
     <!-- ================= KOREAN ================= -->
@@ -60,61 +61,95 @@
         <div class="app-info">
             <div><strong>앱:</strong> 통다 (Tongda) · <code>studio.leco.tongda</code></div>
             <div><strong>개발:</strong> Leco · <strong>문의:</strong> <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></div>
-            <div class="effective-date">시행일: 2026년 6월 30일</div>
+            <div class="effective-date">시행일: 2026년 12월 20일 · 이전 버전: 2026년 6월 30일</div>
         </div>
 
-        <p>통다(Tongda)는 만성 통증을 기록·관리하는 모바일 앱입니다. 본 방침은 통다가 어떤 정보를 처리하고 어떻게 보호하는지 설명합니다. 통다는 사용자의 건강 기록을 <strong>기기 내부에만</strong> 저장하며, 별도의 계정이나 클라우드 동기화를 제공하지 않습니다.</p>
+        <p>통다(Tongda)는 만성 통증을 기록·관리하는 모바일 앱입니다. 본 방침은 통다가 어떤 정보를 처리하고 어떻게 보호하는지 설명합니다. 통다는 별도의 계정이나 클라우드 동기화를 제공하지 않으며, 건강 기록은 기기 안에 저장합니다. 사용자가 직접 켜는 「내 AI 에이전트 연결」(7절)을 쓸 때만, 사용자가 허용한 통계와 기록 요약이 외부로 전송됩니다.</p>
 
         <h2>1. 처리하는 정보</h2>
-        <p><strong>건강 기록(통증 일기)</strong> <span class="local-badge">기기에만 저장</span><br>
-        통증 강도(0–10), 신체 부위 표시 그림, 증상 설명, 처치·치료 기록(약·운동·물리치료·시술 등), 통증 이슈명·시작일·상태, 기록 시각. 이 데이터는 기기의 로컬 데이터베이스에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+        <p><strong>건강 기록(통증 일기)</strong> <span class="local-badge">기기에 저장</span><br>
+        통증 강도(0–10), 신체 부위 표시 그림, 증상, 처치·치료 기록(약·운동·물리치료·시술 등), 통증 이름·시작일·상태, 메모, 검사 사진 등 첨부 자료, 기록 시각. 이 데이터는 기기의 로컬 데이터베이스에 저장됩니다. 사용자가 「내 AI 에이전트 연결」에서 허용한 항목만 7절에 따라 전송되며, 그 밖에는 외부 서버로 전송하지 않습니다.</p>
 
         <p><strong>위치 정보</strong> <span class="share-badge">외부 전송(날씨)</span><br>
         홈 화면에 현재 날씨를 표시하기 위해 기기의 위치(위도·경도)를 사용합니다. 좌표는 날씨 조회를 위해 <strong>Open-Meteo 날씨 서비스</strong>로 전송됩니다. 위치는 앱에 저장되지 않으며, 날씨 표시 이외의 용도로 사용하지 않습니다. 위치 권한을 허용하지 않아도 앱의 다른 기능은 정상 동작합니다.</p>
 
         <p><strong>광고 식별자</strong> <span class="share-badge">외부 전송(광고)</span><br>
-        무료 버전에서 보상형 광고를 제공하기 위해 <strong>Google AdMob</strong>(Google Mobile Ads SDK)을 사용합니다. AdMob은 Google의 정책에 따라 다음 정보를 자동으로 수집·이용할 수 있습니다: <strong>광고 식별자(AAID), IP 주소, 기기 정보, 앱 사용·상호작용 데이터, 진단 정보, 대략적 위치</strong>(광고 목적). 자세한 내용은 아래 Google 개인정보처리방침을 참고하세요. 프리미엄 구매 시 광고는 표시되지 않습니다.</p>
+        무료 버전에서 보상형 광고를 제공하기 위해 <strong>Google AdMob</strong>(Google Mobile Ads SDK)을 사용합니다. AdMob은 Google의 정책에 따라 다음 정보를 자동으로 수집·이용할 수 있습니다: <strong>광고 식별자(AAID), IP 주소, 기기 정보, 앱 사용·상호작용 데이터, 진단 정보, 대략적 위치</strong>(광고 목적). 프리미엄 구매 시 광고는 표시되지 않습니다.</p>
+
+        <p><strong>앱 이용 통계</strong> <span class="share-badge">외부 전송(통계)</span><br>
+        앱 개선을 위해 <strong>Google Firebase Analytics</strong>로 화면 열람·버튼 사용 같은 익명 이용 이벤트를 보냅니다. 「내 AI 에이전트 연결」에서는 연결·공유 동작과 그 결과, 연결한 AI의 종류, 오류 분류를 함께 집계합니다. 통증 강도·증상·부위·메모·기록 날짜 등 건강 정보와 연결 인증값은 보내지 않으며, 광고 식별자를 수집하거나 광고 맞춤화에 쓰지 않도록 설정했습니다.</p>
 
         <p><strong>구매 정보</strong><br>
         프리미엄 잠금 해제(<code>premium_unlock</code>) 인앱 구매는 <strong>Google Play</strong>가 처리합니다. 결제 수단 정보는 앱이 수집하지 않으며, 앱은 구매 여부(이용 권한)만 전달받습니다.</p>
 
         <h2>2. 수집하지 않는 정보</h2>
-        <p>통다는 이름, 이메일, 전화번호, 계정 정보를 수집하지 않습니다. 클라우드 동기화나 서버 백업을 제공하지 않으며, 건강 기록을 외부로 판매·공유하지 않습니다.</p>
+        <p>통다는 이름, 이메일, 전화번호, 계정 정보를 수집하지 않습니다. 클라우드 동기화나 서버 백업을 제공하지 않으며, 건강 기록을 판매하지 않습니다. 건강 기록은 사용자가 7절의 기능으로 직접 고른 AI 서비스에 허용한 범위에서만 제공됩니다.</p>
 
         <h2>3. 데이터 저장 및 삭제</h2>
-        <p>모든 통증 기록은 기기 로컬에만 저장됩니다. 앱을 삭제하면 기기에 저장된 데이터가 함께 삭제됩니다. 사용자는 앱 내에서 개별 기록을 직접 수정·삭제할 수 있습니다.</p>
+        <p>통증 기록은 기기 로컬에 저장됩니다. 앱을 삭제하면 기기에 저장된 데이터가 함께 삭제됩니다. 사용자는 앱 내에서 개별 기록을 직접 수정·삭제할 수 있습니다. AI 연결로 전송된 정보의 보관과 삭제는 7절을 따릅니다.</p>
 
-        <h2>4. 데이터 내보내기(백업)</h2>
-        <p>사용자가 직접 자신의 기록을 HTML 또는 JSON 파일로 내보낼 수 있습니다. 내보낸 파일은 사용자가 선택한 위치에 저장되며 전적으로 사용자의 관리 하에 있습니다.</p>
+        <h2>4. 데이터 내보내기(리포트·백업)</h2>
+        <p>사용자가 직접 자신의 기록을 PDF 리포트 또는 백업 파일(.tngd)로 내보낼 수 있습니다. 내보낸 파일은 사용자가 선택한 위치에 저장되며 전적으로 사용자의 관리 하에 있습니다. 백업 파일은 간단한 보호만 적용되므로 안전한 곳에 보관하세요.</p>
 
         <h2>5. 제3자 서비스</h2>
         <table>
             <tr><th>서비스</th><th>용도</th><th>전송 정보</th></tr>
             <tr><td>Google AdMob</td><td>무료 버전 광고</td><td>광고 ID·IP 주소·기기 정보·앱 사용/진단 데이터·대략적 위치</td></tr>
+            <tr><td>Google Firebase Analytics</td><td>익명 앱 이용 통계</td><td>이용 이벤트, 앱 인스턴스 ID, 기기·앱 정보(건강 정보 제외)</td></tr>
             <tr><td>Open-Meteo</td><td>날씨 표시</td><td>위치 좌표(위도·경도)</td></tr>
             <tr><td>Google Play 결제</td><td>인앱 구매 처리</td><td>구매 거래(Google이 처리)</td></tr>
+            <tr><td>Cloudflare, Inc.</td><td>AI 연결 중계(7절, 사용 시)</td><td>연결 정보, 요청 범위, 암호화된 공유 결과</td></tr>
+            <tr><td>사용자가 고른 AI 서비스</td><td>AI 연결(7절, 사용 시)</td><td>사용자가 허용한 통계·기록 요약</td></tr>
         </table>
-        <p>Google의 개인정보처리방침: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> · Open-Meteo: <a href="https://open-meteo.com/en/terms">open-meteo.com</a></p>
+        <p>Google 개인정보처리방침: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> · Open-Meteo: <a href="https://open-meteo.com/en/terms">open-meteo.com</a> · Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 
         <h2>6. 권한</h2>
         <ul>
-            <li><strong>인터넷</strong> — 날씨 조회 및 광고</li>
+            <li><strong>인터넷</strong> — 날씨 조회, 광고, 이용 통계, AI 연결 중계</li>
             <li><strong>위치</strong> — 현재 날씨 표시(선택)</li>
-            <li><strong>알림</strong> — 기록 리마인더</li>
+            <li><strong>알림</strong> — 기록 리마인더, AI 자동 공유 실행 표시</li>
             <li><strong>정확한 알람</strong> — 리마인더를 지정 시각에 표시</li>
+            <li><strong>포그라운드 서비스(데이터 동기화)</strong> — 프리미엄 AI 자동 공유가 켜진 연결이 실행 중일 때 알림을 표시하고 요청에 응답</li>
             <li><strong>광고 ID</strong> — 광고 제공</li>
         </ul>
 
-        <h2>7. 데이터 보안</h2>
-        <p>건강 기록은 기기 내부에 저장되어 외부로 전송되지 않습니다. 외부 전송이 발생하는 항목은 날씨 표시를 위한 위치 좌표와 광고를 위한 광고 식별자에 한합니다.</p>
+        <h2>7. 내 AI 에이전트 연결(선택 기능)</h2>
+        <p>설정 → 리포트 → 「내 AI 에이전트 연결」에서 사용자가 직접 켜는 기능입니다. 사용하지 않으면 이 절의 전송은 일어나지 않습니다.</p>
+        <p><strong>받는 곳</strong><br>
+        ① 중계: <strong>Cloudflare, Inc.</strong>(Cloudflare Workers·D1). 미국 등 국외의 데이터센터에서 처리될 수 있습니다. ② 수신 AI: 사용자가 연결한 AI 서비스(예: OpenAI ChatGPT·Codex, Anthropic Claude, Meta Muse 또는 사용자가 지정한 MCP 클라이언트). 어떤 회사의 AI에 보낼지는 사용자가 정하며, 받은 뒤의 처리와 보관은 해당 회사의 방침을 따릅니다.</p>
+        <p><strong>보내는 항목(사용자가 허용한 기간·항목만)</strong></p>
+        <ul>
+            <li>통증 통계: 기록한 날 수, 기록 건수, 평균·최고 강도, 기간별 평균 강도</li>
+            <li>날짜별 통증 기록: 날짜마다 통증 이름(직접 입력한 이름 포함), 기록 횟수, 그날 강도(처음·최근·최저·최고·평균), 처치 분류와 항목 이름(직접 입력한 이름 포함)·횟수, 그 처치에 연결한 통증 이름</li>
+            <li>메모(함께 허용한 경우): 날짜별 기록에 포함되는 각 통증 기록·처치에 적은 메모와 그 시각·통증 이름. 기록당 최대 500자이며 더 길면 잘렸다는 표시와 함께 보냅니다.</li>
+            <li>기본 목록의 증상, 처치 분류, 처치·약 이름별 횟수</li>
+            <li>몸 그림의 앞·뒤 표시 건수와 대략적인 부위, 처음·최근·누적 몸 그림과 그 날짜·겹친 건수(그림은 연결당 한 번)</li>
+            <li>연결 운영 정보: 무작위 연결 식별자, 인증값의 해시, ChatGPT 연결의 암호화된 인증 자료, 요청 기간·항목·상태·만료 시각</li>
+        </ul>
+        <p>사진·첨부 자료, GPS 위치, 몸 그림의 원본 좌표, 기록 원본은 보내지 않습니다. 메모는 사용자가 날짜별 기록과 함께 허용한 경우에만 보냅니다.</p>
+        <p><strong>목적·방법·시기</strong><br>
+        사용자가 고른 AI가 기록 통계를 설명할 수 있도록, AI가 요청하고 사용자가 허용할 때마다 기기에서 결과를 암호화(AES-GCM)해 HTTPS로 중계 서버에 보내고, AI가 받을 때 중계 서버가 한 번 복호화해 전달합니다. 무료는 오늘을 포함한 최근 7일 기록을 요청마다 광고를 본 뒤 직접 허용합니다. 프리미엄은 전체 기간을 직접 허용하거나, 연결마다 자동 공유를 켜며 전체 내용에 동의한 경우 그 연결이 요청한 항목을 연결 서비스가 실행 중이고 화면이 켜진 채 잠금이 풀린 동안 묻지 않고 보냅니다. 연결할 때 민감정보(건강 정보) 처리와 국외 이전에 각각 동의를 받습니다.</p>
+        <p><strong>보관 기간</strong></p>
+        <ul>
+            <li>요청: 5분 동안 유효합니다.</li>
+            <li>허용한 결과: 암호화된 상태로 승인 후 2분 동안만 보관하며, AI가 처음 받을 때 사용 중인 데이터베이스에서 삭제합니다. 받지 않은 결과와 만료된 요청은 이후 요청이나 연결 등록 때 정리합니다.</li>
+            <li>연결: 마지막 갱신 후 최대 90일 유효하며, 연결을 해제하면 연결·인증 정보를 삭제합니다.</li>
+            <li>삭제 후에도 Cloudflare D1의 복구 기록에 암호화된 결과와 요청·연결·인증 정보가 일정 기간 남을 수 있습니다.</li>
+            <li>AI에 전달된 내용은 해당 AI와의 대화에 남을 수 있으며, 그 보관·삭제는 해당 서비스의 방침을 따릅니다.</li>
+        </ul>
+        <p><strong>끄는 방법</strong><br>
+        「내 AI 에이전트 연결」에서 연결별로 자동 공유를 끄거나 연결을 해제할 수 있고, 자동 공유 실행 알림에서 전체 자동 공유를 멈출 수 있습니다. 요청마다 거절할 수 있으며, 동의하지 않아도 일기의 다른 기능은 그대로 사용할 수 있습니다. 중계 서버의 상세 안내: <a href="https://tongda-personal.leco-studio26.workers.dev/privacy">tongda-personal.leco-studio26.workers.dev/privacy</a></p>
 
-        <h2>8. 아동 개인정보</h2>
+        <h2>8. 데이터 보안</h2>
+        <p>건강 기록은 기기 내부에 저장됩니다. 외부 전송이 발생하는 항목은 날씨 표시를 위한 위치 좌표, 광고를 위한 광고 식별자와 관련 정보, 익명 이용 통계, 그리고 사용자가 「내 AI 에이전트 연결」에서 허용한 항목(7절)입니다. AI 연결의 공유 결과는 기기에서 암호화하며, 모든 전송에는 HTTPS를 사용합니다.</p>
+
+        <h2>9. 아동 개인정보</h2>
         <p>본 앱은 만 14세 미만 아동을 주 대상으로 하지 않습니다.</p>
 
-        <h2>9. 방침 변경</h2>
-        <p>본 방침이 변경되는 경우 본 페이지를 통해 변경 내용을 고지합니다.</p>
+        <h2>10. 방침 변경</h2>
+        <p>본 방침이 변경되는 경우 본 페이지를 통해 변경 내용을 고지합니다. 2026년 12월 20일: 「내 AI 에이전트 연결」, 앱 이용 통계, 리포트·백업 형식, 일본어판을 반영했습니다.</p>
 
-        <h2>10. 문의</h2>
+        <h2>11. 문의</h2>
         <p>개인정보 처리에 관한 문의: <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></p>
     </section>
 
@@ -124,62 +159,194 @@
         <div class="app-info">
             <div><strong>App:</strong> Tongda · <code>studio.leco.tongda</code></div>
             <div><strong>Developer:</strong> Leco · <strong>Contact:</strong> <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></div>
-            <div class="effective-date">Effective date: June 30, 2026</div>
+            <div class="effective-date">Effective date: December 20, 2026 · Previous version: June 30, 2026</div>
         </div>
 
-        <p>Tongda is a mobile app for tracking and managing chronic pain. This policy explains what information Tongda processes and how it is protected. Tongda stores your health records <strong>only on your device</strong> and provides no account or cloud sync.</p>
+        <p>Tongda is a mobile app for tracking and managing chronic pain. This policy explains what information Tongda processes and how it is protected. Tongda provides no account or cloud sync and stores your health records on your device. Only when you turn on "Connect my AI agents" (section 7) are the statistics and record summaries you allow sent off the device.</p>
 
         <h2>1. Information We Process</h2>
-        <p><strong>Health records (pain diary)</strong> <span class="local-badge">on-device only</span><br>
-        Pain intensity (0–10), body-map drawings, symptom notes, treatment records (medication, exercise, physical therapy, procedures, etc.), pain issue name / start date / status, and timestamps. This data is stored only in the device's local database and is never sent to any server.</p>
+        <p><strong>Health records (pain diary)</strong> <span class="local-badge">stored on device</span><br>
+        Pain intensity (0–10), body-map drawings, symptoms, treatment records (medication, exercise, physical therapy, procedures, etc.), pain issue name / start date / status, notes, attached images such as scan photos, and timestamps. This data is stored in the device's local database. Only the items you allow in "Connect my AI agents" are sent, as described in section 7; otherwise it is not sent to any server.</p>
 
         <p><strong>Location</strong> <span class="share-badge">sent externally (weather)</span><br>
-        Your device location (latitude/longitude) is used to show current weather on the home screen. The coordinates are sent to the <strong>Open-Meteo</strong> weather service to retrieve weather. Location is not stored by the app and is used only to display weather. The app's other features work even if you deny the location permission.</p>
+        Your device location (latitude/longitude) is used to show current weather on the home screen. The coordinates are sent to the <strong>Open-Meteo</strong> weather service. Location is not stored by the app and is used only to display weather. The app's other features work even if you deny the location permission.</p>
 
         <p><strong>Advertising identifier</strong> <span class="share-badge">sent externally (ads)</span><br>
-        The free version uses <strong>Google AdMob</strong> (the Google Mobile Ads SDK) to show rewarded ads. In accordance with Google's policies, AdMob may automatically collect and use: <strong>the advertising ID (AAID), IP address, device information, app usage/interaction data, diagnostics, and approximate location</strong> (for advertising). See Google's Privacy Policy below for details. No ads are shown after a Premium purchase.</p>
+        The free version uses <strong>Google AdMob</strong> (the Google Mobile Ads SDK) to show rewarded ads. In accordance with Google's policies, AdMob may automatically collect and use: <strong>the advertising ID (AAID), IP address, device information, app usage/interaction data, diagnostics, and approximate location</strong> (for advertising). No ads are shown after a Premium purchase.</p>
+
+        <p><strong>App usage statistics</strong> <span class="share-badge">sent externally (analytics)</span><br>
+        To improve the app, Tongda sends anonymous usage events such as screens opened and buttons used to <strong>Google Firebase Analytics</strong>. For "Connect my AI agents" it also counts connection and sharing actions, their results, the type of AI connected and error categories. It never sends health information such as intensity, symptoms, body regions, notes or record dates, or connection credentials, and it is configured not to collect the advertising ID or use the data for ad personalization.</p>
 
         <p><strong>Purchase information</strong><br>
         The Premium unlock (<code>premium_unlock</code>) in-app purchase is handled by <strong>Google Play</strong>. The app does not collect payment details and only receives your entitlement (purchased or not).</p>
 
         <h2>2. Information We Do Not Collect</h2>
-        <p>Tongda does not collect your name, email, phone number, or account information. It provides no cloud sync or server backup, and never sells or shares your health records.</p>
+        <p>Tongda does not collect your name, email, phone number, or account information. It provides no cloud sync or server backup and never sells your health records. Health records are provided only to an AI service you choose, within the scope you allow, through the feature in section 7.</p>
 
-        <h2>3. Data Storage & Deletion</h2>
-        <p>All pain records are stored only on your device. Uninstalling the app deletes the data stored on the device. You can edit or delete individual records within the app at any time.</p>
+        <h2>3. Data Storage &amp; Deletion</h2>
+        <p>Pain records are stored on your device. Uninstalling the app deletes the data stored on the device. You can edit or delete individual records within the app at any time. Retention and deletion of information sent through an AI connection follow section 7.</p>
 
-        <h2>4. Data Export (Backup)</h2>
-        <p>You can export your own records as an HTML or JSON file. The exported file is saved to a location you choose and remains entirely under your control.</p>
+        <h2>4. Data Export (Reports &amp; Backup)</h2>
+        <p>You can export your own records as a PDF report or a backup file (.tngd). The exported file is saved to a location you choose and remains entirely under your control. Backup files have only light protection, so keep them somewhere safe.</p>
 
         <h2>5. Third-Party Services</h2>
         <table>
             <tr><th>Service</th><th>Purpose</th><th>Data sent</th></tr>
             <tr><td>Google AdMob</td><td>Ads (free version)</td><td>Ad ID, IP address, device info, app usage/diagnostics, approximate location</td></tr>
+            <tr><td>Google Firebase Analytics</td><td>Anonymous usage statistics</td><td>Usage events, app instance ID, device and app info (no health information)</td></tr>
             <tr><td>Open-Meteo</td><td>Weather display</td><td>Location coordinates (lat/lon)</td></tr>
             <tr><td>Google Play Billing</td><td>In-app purchase</td><td>Purchase transaction (handled by Google)</td></tr>
+            <tr><td>Cloudflare, Inc.</td><td>AI connection relay (section 7, when used)</td><td>Connection data, request scope, encrypted shared result</td></tr>
+            <tr><td>The AI service you choose</td><td>AI connection (section 7, when used)</td><td>Statistics and record summaries you allow</td></tr>
         </table>
-        <p>Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> · Open-Meteo: <a href="https://open-meteo.com/en/terms">open-meteo.com</a></p>
+        <p>Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a> · Open-Meteo: <a href="https://open-meteo.com/en/terms">open-meteo.com</a> · Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 
         <h2>6. Permissions</h2>
         <ul>
-            <li><strong>Internet</strong> — weather lookup and ads</li>
+            <li><strong>Internet</strong> — weather lookup, ads, usage statistics, AI connection relay</li>
             <li><strong>Location</strong> — show current weather (optional)</li>
-            <li><strong>Notifications</strong> — record reminders</li>
+            <li><strong>Notifications</strong> — record reminders, automatic AI sharing status</li>
             <li><strong>Exact alarm</strong> — deliver reminders at the scheduled time</li>
+            <li><strong>Foreground service (data sync)</strong> — while a connection with Premium automatic AI sharing runs, show a notification and answer its requests</li>
             <li><strong>Ad ID</strong> — serve ads</li>
         </ul>
 
-        <h2>7. Data Security</h2>
-        <p>Health records are stored on your device and are not transmitted externally. The only data sent off-device is location coordinates (for weather) and the advertising identifier (for ads).</p>
+        <h2>7. Connect my AI agents (optional)</h2>
+        <p>You turn this feature on yourself in Settings → Report → "Connect my AI agents". If you do not use it, nothing in this section is sent.</p>
+        <p><strong>Recipients</strong><br>
+        (1) Relay: <strong>Cloudflare, Inc.</strong> (Cloudflare Workers and D1), which may process information in data centers abroad, including in the United States. (2) Receiving AI: the AI service you connect (for example OpenAI ChatGPT or Codex, Anthropic Claude, Meta Muse, or an MCP client you specify). You decide which company's AI receives it, and that company's policy applies after it receives the data.</p>
+        <p><strong>What is sent (only the dates and items you allow)</strong></p>
+        <ul>
+            <li>Pain statistics: days recorded, number of records, average and highest intensity, average intensity by period</li>
+            <li>Daily pain records: for each day, issue names (including names you typed), record counts, that day's intensities (first, last, lowest, highest, average), and treatment categories and item names (including names you typed) with counts and the issue each treatment is linked to</li>
+            <li>Memos (when you also allow them): the notes written on each pain record and treatment included in the daily records, with their time and issue name, up to 500 characters each (longer ones are sent cut and marked as cut)</li>
+            <li>Counts of symptoms, treatment categories and treatment or medicine names from preset lists</li>
+            <li>Front and back body-map mark counts and approximate regions; first, latest and cumulative body maps with their dates and layer counts (drawings once per connection)</li>
+            <li>Connection data: a random connection ID, credential hashes, encrypted authentication material for ChatGPT connections, and each request's period, items, status and expiry</li>
+        </ul>
+        <p>Photos and attachments, GPS location, raw drawing coordinates and original diary entries are never sent. Memos are sent only when you allow them together with daily records.</p>
+        <p><strong>Purpose, method and timing</strong><br>
+        So that the AI you choose can describe your diary statistics, each time the AI asks and you allow it, your device encrypts the result (AES-GCM) and sends it over HTTPS to the relay, which decrypts it once when the AI retrieves it. On the free plan you share the last 7 days including today, watching an ad and approving each request yourself. With Premium you can approve any period yourself, or turn on automatic sharing for a connection by agreeing to everything it covers; that connection then receives the items it requests without asking while the connection service is running and the screen is on and unlocked. When you connect, you give separate consent to processing sensitive (health) information and to transfer abroad.</p>
+        <p><strong>Retention</strong></p>
+        <ul>
+            <li>Requests are valid for 5 minutes.</li>
+            <li>An approved result is kept encrypted for at most 2 minutes after approval and is deleted from the active database when the AI first retrieves it. Unretrieved results and expired requests are cleared during a later request or connection registration.</li>
+            <li>A connection stays valid for up to 90 days after its last update. Disconnecting deletes the connection and authentication data.</li>
+            <li>After deletion, Cloudflare D1 recovery history may retain encrypted results and request, connection and authentication data for a limited time.</li>
+            <li>Information delivered to an AI may remain in your conversation with it; its retention and deletion follow that service's policy.</li>
+        </ul>
+        <p><strong>How to turn it off</strong><br>
+        In "Connect my AI agents" you can turn off automatic sharing or disconnect each connection, and you can stop all automatic sharing from its notification. You can decline any request, and you can use the rest of the diary without agreeing. Relay details: <a href="https://tongda-personal.leco-studio26.workers.dev/privacy">tongda-personal.leco-studio26.workers.dev/privacy</a></p>
 
-        <h2>8. Children's Privacy</h2>
+        <h2>8. Data Security</h2>
+        <p>Health records are stored on your device. Data sent off-device is limited to location coordinates (for weather), the advertising identifier and related information (for ads), anonymous usage statistics, and the items you allow in "Connect my AI agents" (section 7). Shared AI results are encrypted on your device, and all transfers use HTTPS.</p>
+
+        <h2>9. Children's Privacy</h2>
         <p>This app is not primarily directed at children under 14.</p>
 
-        <h2>9. Changes to This Policy</h2>
-        <p>If this policy changes, we will post the updated version on this page.</p>
+        <h2>10. Changes to This Policy</h2>
+        <p>If this policy changes, we will post the updated version on this page. December 20, 2026: added "Connect my AI agents", app usage statistics, the report and backup formats, and a Japanese version.</p>
 
-        <h2>10. Contact</h2>
+        <h2>11. Contact</h2>
         <p>For privacy inquiries: <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></p>
+    </section>
+
+    <!-- ================= JAPANESE ================= -->
+    <section id="ja" class="hidden">
+        <h1>プライバシーポリシー</h1>
+        <div class="app-info">
+            <div><strong>アプリ：</strong> Tongda · <code>studio.leco.tongda</code></div>
+            <div><strong>開発：</strong> Leco · <strong>お問い合わせ：</strong> <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></div>
+            <div class="effective-date">施行日：2026年12月20日 · 旧版：2026年6月30日</div>
+        </div>
+
+        <p>Tongdaは慢性的な痛みを記録・管理するモバイルアプリです。本ポリシーでは、Tongdaが取り扱う情報とその保護方法を説明します。Tongdaはアカウントやクラウド同期を提供せず、健康記録は端末内に保存します。ご自身でオンにする「マイAIエージェント連携」（第7条）を使う場合に限り、許可した統計と記録の要約が端末の外に送られます。</p>
+
+        <h2>1. 取り扱う情報</h2>
+        <p><strong>健康記録（痛みの日記）</strong> <span class="local-badge">端末に保存</span><br>
+        痛みの強度（0〜10）、体の部位を示した図、症状、処置・治療の記録（薬・運動・理学療法・施術など）、痛みの名前・開始日・状態、メモ、検査画像などの添付資料、記録時刻。これらは端末のローカルデータベースに保存されます。「マイAIエージェント連携」で許可した項目だけが第7条に従って送られ、それ以外は外部のサーバーに送信しません。</p>
+
+        <p><strong>位置情報</strong> <span class="share-badge">外部送信（天気）</span><br>
+        ホーム画面に現在の天気を表示するため、端末の位置（緯度・経度）を使用します。座標は天気の取得のために<strong>Open-Meteo</strong>の天気サービスへ送信されます。位置はアプリに保存せず、天気の表示以外には使用しません。位置情報の権限を許可しなくても、ほかの機能は通常どおり使えます。</p>
+
+        <p><strong>広告識別子</strong> <span class="share-badge">外部送信（広告）</span><br>
+        無料版ではリワード広告を表示するため<strong>Google AdMob</strong>（Google Mobile Ads SDK）を使用します。AdMobはGoogleのポリシーに従い、<strong>広告識別子（AAID）、IPアドレス、端末情報、アプリの利用・操作データ、診断情報、おおよその位置</strong>（広告目的）を自動的に収集・利用する場合があります。プレミアムを購入すると広告は表示されません。</p>
+
+        <p><strong>アプリの利用統計</strong> <span class="share-badge">外部送信（統計）</span><br>
+        アプリの改善のため、画面の表示やボタンの操作などの匿名の利用イベントを<strong>Google Firebase Analytics</strong>に送ります。「マイAIエージェント連携」では、連携・共有の操作とその結果、連携したAIの種類、エラーの分類も集計します。痛みの強度・症状・部位・メモ・記録日などの健康情報や接続の認証情報は送らず、広告識別子の収集や広告のパーソナライズに使わない設定にしています。</p>
+
+        <p><strong>購入情報</strong><br>
+        プレミアムのロック解除（<code>premium_unlock</code>）のアプリ内購入は<strong>Google Play</strong>が処理します。支払い方法の情報はアプリでは収集せず、購入の有無（利用権）のみを受け取ります。</p>
+
+        <h2>2. 収集しない情報</h2>
+        <p>Tongdaは氏名、メールアドレス、電話番号、アカウント情報を収集しません。クラウド同期やサーバーへのバックアップは提供せず、健康記録を販売しません。健康記録は、第7条の機能でご自身が選んだAIサービスに、許可した範囲でのみ提供されます。</p>
+
+        <h2>3. データの保存と削除</h2>
+        <p>痛みの記録は端末内に保存されます。アプリを削除すると、端末に保存されたデータも削除されます。記録はアプリ内でいつでも個別に編集・削除できます。AI連携で送られた情報の保存と削除は第7条に従います。</p>
+
+        <h2>4. データの書き出し（レポート・バックアップ）</h2>
+        <p>ご自身の記録をPDFレポートまたはバックアップファイル（.tngd）として書き出せます。書き出したファイルはご自身が選んだ場所に保存され、すべてご自身で管理します。バックアップファイルには簡易的な保護しかかかっていないため、安全な場所に保管してください。</p>
+
+        <h2>5. 第三者サービス</h2>
+        <table>
+            <tr><th>サービス</th><th>目的</th><th>送信する情報</th></tr>
+            <tr><td>Google AdMob</td><td>無料版の広告</td><td>広告ID・IPアドレス・端末情報・アプリの利用/診断データ・おおよその位置</td></tr>
+            <tr><td>Google Firebase Analytics</td><td>匿名の利用統計</td><td>利用イベント、アプリインスタンスID、端末・アプリ情報（健康情報を除く）</td></tr>
+            <tr><td>Open-Meteo</td><td>天気の表示</td><td>位置の座標（緯度・経度）</td></tr>
+            <tr><td>Google Play 決済</td><td>アプリ内購入の処理</td><td>購入取引（Googleが処理）</td></tr>
+            <tr><td>Cloudflare, Inc.</td><td>AI連携の中継（第7条、利用時）</td><td>接続情報、リクエストの範囲、暗号化された共有結果</td></tr>
+            <tr><td>ご自身が選んだAIサービス</td><td>AI連携（第7条、利用時）</td><td>許可した統計・記録の要約</td></tr>
+        </table>
+        <p>Googleのプライバシーポリシー：<a href="https://policies.google.com/privacy">policies.google.com/privacy</a> · Open-Meteo：<a href="https://open-meteo.com/en/terms">open-meteo.com</a> · Cloudflare：<a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
+
+        <h2>6. 権限</h2>
+        <ul>
+            <li><strong>インターネット</strong> — 天気の取得、広告、利用統計、AI連携の中継</li>
+            <li><strong>位置情報</strong> — 現在の天気の表示（任意）</li>
+            <li><strong>通知</strong> — 記録のリマインダー、AI自動共有の動作表示</li>
+            <li><strong>正確なアラーム</strong> — リマインダーを指定時刻に表示</li>
+            <li><strong>フォアグラウンドサービス（データ同期）</strong> — プレミアムのAI自動共有がオンの接続が動作している間、通知を表示してリクエストに応答</li>
+            <li><strong>広告ID</strong> — 広告の表示</li>
+        </ul>
+
+        <h2>7. マイAIエージェント連携（任意の機能）</h2>
+        <p>設定 → レポート →「マイAIエージェント連携」でご自身がオンにする機能です。使わない場合、本条の送信は行われません。</p>
+        <p><strong>提供先</strong><br>
+        ① 中継：<strong>Cloudflare, Inc.</strong>（Cloudflare Workers・D1）。米国を含む国外のデータセンターで取り扱われる場合があります。② 受け取るAI：ご自身が連携したAIサービス（例：OpenAI ChatGPT・Codex、Anthropic Claude、Meta Muse、またはご自身で指定したMCPクライアント）。どの会社のAIに送るかはご自身が決め、受け取った後の取り扱いと保存はその会社のポリシーに従います。</p>
+        <p><strong>送る項目（許可した期間・項目のみ）</strong></p>
+        <ul>
+            <li>痛みの統計：記録した日数、記録件数、平均・最大の強度、期間ごとの平均強度</li>
+            <li>日別の痛みの記録：日ごとの痛みの名前（ご自身で入力した名前を含む）、記録回数、その日の強度（最初・最後・最小・最大・平均）、処置の分類と項目名（ご自身で入力した名前を含む）・回数、その処置に結び付けた痛みの名前</li>
+            <li>メモ（あわせて許可した場合）：日別の記録に含まれる各痛みの記録・処置に書いたメモと、その時刻・痛みの名前。1件あたり最大500文字で、それより長い場合は切れたことを示して送ります。</li>
+            <li>既定の一覧にある症状、処置の分類、処置・薬の名前ごとの回数</li>
+            <li>体の図の表・裏の印の件数とおおよその部位、初回・最新・累積の体の図とその日付・重ねた件数（図は接続ごとに1回）</li>
+            <li>接続の運用情報：ランダムな接続識別子、認証情報のハッシュ値、ChatGPT接続の暗号化された認証データ、リクエストの期間・項目・状態・有効期限</li>
+        </ul>
+        <p>写真・添付資料、GPSの位置情報、体の図の元の座標、日記の記録そのものは送りません。メモは日別の記録とあわせて許可した場合にだけ送ります。</p>
+        <p><strong>目的・方法・時期</strong><br>
+        ご自身が選んだAIが記録の統計を説明できるよう、AIがリクエストしてご自身が許可するたびに、端末で結果を暗号化（AES-GCM）してHTTPSで中継サーバーに送り、AIが受け取る際に中継サーバーが一度だけ復号して渡します。無料版では今日を含む直近7日間の記録を、リクエストごとに広告を見てからご自身で許可します。プレミアムでは全期間をご自身で許可できるほか、接続ごとに自動共有をオンにして全体に同意した場合、その接続がリクエストした項目を、接続サービスが動作中で画面がオンかつロック解除のあいだ確認なしで送ります。連携の際には、要配慮個人情報（健康情報）の取り扱いと国外への移転について、それぞれ同意をいただきます。</p>
+        <p><strong>保存期間</strong></p>
+        <ul>
+            <li>リクエスト：5分間有効です。</li>
+            <li>許可した結果：暗号化した状態で承認後最長2分間だけ保存し、AIが最初に受け取った時点で稼働中のデータベースから削除します。受け取られなかった結果や期限切れのリクエストは、その後のリクエストや接続登録の際に削除します。</li>
+            <li>接続：最終更新から最長90日間有効です。接続を解除すると接続・認証情報を削除します。</li>
+            <li>削除後も、Cloudflare D1の復旧用の履歴に、暗号化された結果やリクエスト・接続・認証情報が一定期間残る場合があります。</li>
+            <li>AIに渡した情報はそのAIとの会話に残る場合があり、その保存・削除は各サービスのポリシーに従います。</li>
+        </ul>
+        <p><strong>オフにする方法</strong><br>
+        「マイAIエージェント連携」で接続ごとに自動共有をオフにしたり接続を解除したりでき、自動共有の動作通知からすべての自動共有を止められます。リクエストはいつでも拒否でき、同意しなくても日記のほかの機能はそのまま使えます。中継サーバーの詳しい案内：<a href="https://tongda-personal.leco-studio26.workers.dev/privacy">tongda-personal.leco-studio26.workers.dev/privacy</a></p>
+
+        <h2>8. データのセキュリティ</h2>
+        <p>健康記録は端末内に保存されます。外部に送信されるのは、天気表示のための位置座標、広告のための広告識別子と関連情報、匿名の利用統計、そして「マイAIエージェント連携」で許可した項目（第7条）です。AI連携の共有結果は端末で暗号化し、すべての送信にHTTPSを使用します。</p>
+
+        <h2>9. 子どものプライバシー</h2>
+        <p>本アプリは14歳未満の子どもを主な対象としていません。</p>
+
+        <h2>10. ポリシーの変更</h2>
+        <p>本ポリシーを変更する場合は、このページでお知らせします。2026年12月20日：「マイAIエージェント連携」、アプリの利用統計、レポート・バックアップの形式、日本語版を追加しました。</p>
+
+        <h2>11. お問い合わせ</h2>
+        <p>個人情報の取り扱いに関するお問い合わせ：<a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></p>
     </section>
 
     <footer>© 2026 Leco · 통다 (Tongda)</footer>
@@ -187,18 +354,16 @@
 
 <script>
     function setLang(lang) {
-        var ko = document.getElementById('ko'), en = document.getElementById('en');
-        var bko = document.getElementById('btn-ko'), ben = document.getElementById('btn-en');
-        var isKo = lang === 'ko';
-        ko.classList.toggle('hidden', !isKo);
-        en.classList.toggle('hidden', isKo);
-        bko.classList.toggle('active', isKo);
-        ben.classList.toggle('active', !isKo);
+        ['ko', 'en', 'ja'].forEach(function (code) {
+            document.getElementById(code).classList.toggle('hidden', code !== lang);
+            document.getElementById('btn-' + code).classList.toggle('active', code === lang);
+        });
         document.documentElement.lang = lang;
     }
-    if ((navigator.language || '').toLowerCase().indexOf('ko') !== 0) {
-        setLang('en');
-    }
+    var browser = (navigator.language || '').toLowerCase();
+    if (location.hash === '#en' || location.hash === '#ja' || location.hash === '#ko') setLang(location.hash.slice(1));
+    else if (browser.indexOf('ja') === 0) setLang('ja');
+    else if (browser.indexOf('ko') !== 0) setLang('en');
 </script>
 </body>
 </html>
