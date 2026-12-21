@@ -140,6 +140,7 @@
         <p><strong>끄는 방법</strong><br>
         「내 AI 에이전트 연결」에서 연결별로 자동 공유를 끄거나 연결을 해제할 수 있고, 자동 공유 실행 알림에서 전체 자동 공유를 멈출 수 있습니다. 요청마다 거절할 수 있으며, 동의하지 않아도 일기의 다른 기능은 그대로 사용할 수 있습니다. 중계 서버의 상세 안내: <a href="https://tongda-personal.leco-studio26.workers.dev/privacy">tongda-personal.leco-studio26.workers.dev/privacy</a></p>
 
+        <p>요청 알림을 지원하는 버전에서 AI 연결을 쓰면 알림 전달에 필요한 기기별 푸시 토큰과 임의의 설치 식별자가 Cloudflare 중계 서버에 등록됩니다. AI의 연결 또는 자료 공유 요청이 발생할 때만 Google Firebase Cloud Messaging(FCM)을 이용해 일반 알림과 불투명한 연결 식별 신호를 보내며, 푸시에는 건강 기록, 메모, 그림, AI 연결 키가 포함되지 않습니다. Google은 국외에서 푸시 전달 정보를 처리할 수 있습니다. 연결 해제 또는 만료 시 해당 토큰 매핑을 제거합니다. 기기 알림을 끄거나 알림이 늦으면 앱에서 새로고침해 요청을 확인할 수 있습니다.</p>
         <h2>8. 데이터 보안</h2>
         <p>건강 기록은 기기 내부에 저장됩니다. 외부 전송이 발생하는 항목은 날씨 표시를 위한 위치 좌표, 광고를 위한 광고 식별자와 관련 정보, 익명 이용 통계, 그리고 사용자가 「내 AI 에이전트 연결」에서 허용한 항목(7절)입니다. AI 연결의 공유 결과는 기기에서 암호화하며, 모든 전송에는 HTTPS를 사용합니다.</p>
 
@@ -238,6 +239,7 @@
         <p><strong>How to turn it off</strong><br>
         In "Connect my AI agents" you can turn off automatic sharing or disconnect each connection, and you can stop all automatic sharing from its notification. You can decline any request, and you can use the rest of the diary without agreeing. Relay details: <a href="https://tongda-personal.leco-studio26.workers.dev/privacy">tongda-personal.leco-studio26.workers.dev/privacy</a></p>
 
+        <p>When you use an AI connection in a version that supports request alerts, a device push token and a random installation identifier are registered with the Cloudflare relay to deliver alerts. Only connection and sharing requests trigger Google Firebase Cloud Messaging (FCM), which carries a generic notice and an opaque connection hint. The push does not contain health records, notes, drawings or AI connection keys. Google may process delivery information outside your country. The token mapping is removed when a connection is disconnected or expires. You can disable device notifications and check requests in the app if alerts are unavailable or delayed.</p>
         <h2>8. Data Security</h2>
         <p>Health records are stored on your device. Data sent off-device is limited to location coordinates (for weather), the advertising identifier and related information (for ads), anonymous usage statistics, and the items you allow in "Connect my AI agents" (section 7). Shared AI results are encrypted on your device, and all transfers use HTTPS.</p>
 
@@ -336,6 +338,7 @@
         <p><strong>オフにする方法</strong><br>
         「マイAIエージェント連携」で接続ごとに自動共有をオフにしたり接続を解除したりでき、自動共有の動作通知からすべての自動共有を止められます。リクエストはいつでも拒否でき、同意しなくても日記のほかの機能はそのまま使えます。中継サーバーの詳しい案内：<a href="https://tongda-personal.leco-studio26.workers.dev/privacy">tongda-personal.leco-studio26.workers.dev/privacy</a></p>
 
+        <p>リクエスト通知をサポートするバージョンでAI連携を利用すると、通知配信に必要な端末のプッシュトークンとランダムなインストール識別子がCloudflareの中継サーバーに登録されます。連携やデータ共有のリクエストが発生したときだけGoogle Firebase Cloud Messaging（FCM）で一般的な通知と不透明な接続識別用の信号を送ります。通知には健康記録、メモ、体の図、AI連携キーは含まれません。Googleは国外で配信情報を処理する場合があります。連携解除または有効期限切れの際にトークンの対応付けを削除します。端末の通知をオフにした場合や通知が遅れた場合でも、アプリを更新してリクエストを確認できます。</p>
         <h2>8. データのセキュリティ</h2>
         <p>健康記録は端末内に保存されます。外部に送信されるのは、天気表示のための位置座標、広告のための広告識別子と関連情報、匿名の利用統計、そして「マイAIエージェント連携」で許可した項目（第7条）です。AI連携の共有結果は端末で暗号化し、すべての送信にHTTPSを使用します。</p>
 
