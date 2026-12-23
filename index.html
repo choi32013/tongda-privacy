@@ -61,7 +61,7 @@
         <div class="app-info">
             <div><strong>앱:</strong> 통다 (Tongda) · <code>studio.leco.tongda</code></div>
             <div><strong>개발:</strong> Leco · <strong>문의:</strong> <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></div>
-            <div class="effective-date">시행일: 2026년 12월 20일 · 이전 버전: 2026년 6월 30일</div>
+        <div class="effective-date">2026년 12월 23일 개정 · 이전 방침 2026년 12월 20일</div>
         </div>
 
         <p>통다(Tongda)는 만성 통증을 기록·관리하는 모바일 앱입니다. 본 방침은 통다가 어떤 정보를 처리하고 어떻게 보호하는지 설명합니다. 통다는 별도의 계정이나 클라우드 동기화를 제공하지 않으며, 건강 기록은 기기 안에 저장합니다. 사용자가 직접 켜는 「내 AI 에이전트 연결」(7절)을 쓸 때만, 사용자가 허용한 통계와 기록 요약이 외부로 전송됩니다.</p>
@@ -77,7 +77,9 @@
         무료 버전에서 보상형 광고를 제공하기 위해 <strong>Google AdMob</strong>(Google Mobile Ads SDK)을 사용합니다. AdMob은 Google의 정책에 따라 다음 정보를 자동으로 수집·이용할 수 있습니다: <strong>광고 식별자(AAID), IP 주소, 기기 정보, 앱 사용·상호작용 데이터, 진단 정보, 대략적 위치</strong>(광고 목적). 프리미엄 구매 시 광고는 표시되지 않습니다.</p>
 
         <p><strong>앱 이용 통계</strong> <span class="share-badge">외부 전송(통계)</span><br>
-        앱 개선을 위해 <strong>Google Firebase Analytics</strong>로 화면 열람·버튼 사용 같은 익명 이용 이벤트를 보냅니다. 「내 AI 에이전트 연결」에서는 연결·공유 동작과 그 결과, 연결한 AI의 종류, 오류 분류를 함께 집계합니다. 통증 강도·증상·부위·메모·기록 날짜 등 건강 정보와 연결 인증값은 보내지 않으며, 광고 식별자를 수집하거나 광고 맞춤화에 쓰지 않도록 설정했습니다.</p>
+        사용 흐름을 개선하기 위해 Google의 <strong>Firebase Analytics</strong>로 화면 열람, 버튼 사용, 통계 탭 선택, 보고서 열기·내보내기 같은 기본 이벤트를 보냅니다. 통계용 광고 ID 수집과 광고 개인화 신호는 꺼 두었습니다. 광고 제공은 별도로 처리합니다.</p>
+        <p>Android 2.5.29부터 기록 추가 버튼은 통증과 처치를 구분하지 않습니다. 설정의 <strong>AI 연결 사용 통계 보내기</strong>는 처음에 꺼져 있습니다. 켜면 연결 화면 열기, 연결 시작·성공·실패, 연결 해제, 광고 보상·건너뛰기, 자동 공유 설정 취소, 프리미엄 버튼 등 9가지 동작을 집계합니다. 연결 종류와 정해진 오류 분류를 일부 동작에만 덧붙입니다. 기록 공유의 승인·거절과 자동 전송 여부는 보내지 않습니다. 이전 버전에서는 기록 유형과 공유 동작이 집계될 수 있었습니다.</p>
+        <p>언제든 끄면 그때부터 새 AI 연결 이용 이벤트를 기록하지 않습니다. 기본 이벤트는 계속 전송됩니다. 이 선택은 AI에 기록을 공유하는 동의나 요청 알림을 바꾸지 않습니다. Google에서 앱 인스턴스 ID, 앱 및 기기 정보, 세션, IP 주소에서 추정한 대략적인 지역, 구매·광고 관련 자동 이벤트를 처리할 수 있습니다. 통증 기록, 메모, 사진, 몸 그림, 리포트 내용, AI 연결 키는 통계에 포함하지 않습니다. Google은 국외에서 데이터를 처리할 수 있습니다. 이벤트와 사용자별 데이터에는 <a href="https://support.google.com/analytics/answer/7667196?hl=ko">Google 애널리틱스 보관 설정</a>이 적용됩니다. 집계 보고서는 이보다 오래 남을 수 있습니다.</p>
 
         <p><strong>구매 정보</strong><br>
         프리미엄 잠금 해제(<code>premium_unlock</code>) 인앱 구매는 <strong>Google Play</strong>가 처리합니다. 결제 수단 정보는 앱이 수집하지 않으며, 앱은 구매 여부(이용 권한)만 전달받습니다.</p>
@@ -95,7 +97,8 @@
         <table>
             <tr><th>서비스</th><th>용도</th><th>전송 정보</th></tr>
             <tr><td>Google AdMob</td><td>무료 버전 광고</td><td>광고 ID·IP 주소·기기 정보·앱 사용/진단 데이터·대략적 위치</td></tr>
-            <tr><td>Google Firebase Analytics</td><td>익명 앱 이용 통계</td><td>이용 이벤트, 앱 인스턴스 ID, 기기·앱 정보(건강 정보 제외)</td></tr>
+            <tr><td>Google Firebase Analytics</td><td>앱 이용 통계</td><td>이용 이벤트, 앱 인스턴스 ID, 기기·앱 및 대략적인 지역 정보</td></tr>
+            <tr><td>Google Firebase Cloud Messaging (FCM)</td><td>AI 연결 요청 알림</td><td>푸시 등록 토큰과 무작위 식별 신호. 건강 내용 제외</td></tr>
             <tr><td>Open-Meteo</td><td>날씨 표시</td><td>위치 좌표(위도·경도)</td></tr>
             <tr><td>Google Play 결제</td><td>인앱 구매 처리</td><td>구매 거래(Google이 처리)</td></tr>
             <tr><td>Cloudflare, Inc.</td><td>AI 연결 중계(7절, 사용 시)</td><td>연결 정보, 요청 범위, 암호화된 공유 결과</td></tr>
@@ -109,7 +112,7 @@
             <li><strong>위치</strong> — 현재 날씨 표시(선택)</li>
             <li><strong>알림</strong> — 기록 리마인더, AI 자동 공유 실행 표시</li>
             <li><strong>정확한 알람</strong> — 리마인더를 지정 시각에 표시</li>
-            <li><strong>포그라운드 서비스(데이터 동기화)</strong> — 프리미엄 AI 자동 공유가 켜진 연결이 실행 중일 때 알림을 표시하고 요청에 응답</li>
+            <li><strong>포그라운드 서비스(데이터 동기화)</strong> — 2.5.27부터 자동 공유 요청을 실제로 처리할 때만 잠시 알림을 표시합니다.</li>
             <li><strong>광고 ID</strong> — 광고 제공</li>
         </ul>
 
@@ -128,7 +131,7 @@
         </ul>
         <p>사진·첨부 자료, GPS 위치, 몸 그림의 원본 좌표, 기록 원본은 보내지 않습니다. 메모는 사용자가 날짜별 기록과 함께 허용한 경우에만 보냅니다.</p>
         <p><strong>목적·방법·시기</strong><br>
-        사용자가 고른 AI가 기록 통계를 설명할 수 있도록, AI가 요청하고 사용자가 허용할 때마다 기기에서 결과를 암호화(AES-GCM)해 HTTPS로 중계 서버에 보내고, AI가 받을 때 중계 서버가 한 번 복호화해 전달합니다. 무료는 오늘을 포함한 최근 7일 기록을 요청마다 광고를 본 뒤 직접 허용합니다. 프리미엄은 전체 기간을 직접 허용하거나, 연결마다 자동 공유를 켜며 전체 내용에 동의한 경우 그 연결이 요청한 항목을 연결 서비스가 실행 중이고 화면이 켜진 채 잠금이 풀린 동안 묻지 않고 보냅니다. 연결할 때 민감정보(건강 정보) 처리와 국외 이전에 각각 동의를 받습니다.</p>
+        사용자가 고른 AI가 기록 통계를 설명할 수 있도록, AI가 요청하고 사용자가 허용할 때마다 기기에서 결과를 암호화(AES-GCM)해 HTTPS로 중계 서버에 보내고, AI가 받을 때 중계 서버가 한 번 복호화해 전달합니다. 무료는 오늘을 포함한 최근 7일 기록을 요청마다 직접 허용합니다. 광고를 이용할 수 있으면 보상형 광고를 완료해야 하며, 광고가 없어도 직접 허용하는 단계는 유지됩니다. 프리미엄은 전체 기간을 직접 허용하거나, 연결마다 자동 공유를 켜며 전체 내용에 동의한 경우 그 연결이 요청한 항목을 연결 서비스가 실행 중이고 화면이 켜진 채 잠금이 풀린 동안 묻지 않고 보냅니다. 연결할 때 민감정보(건강 정보) 처리와 국외 이전에 각각 동의를 받습니다.</p>
         <p><strong>보관 기간</strong></p>
         <ul>
             <li>요청: 5분 동안 유효합니다.</li>
@@ -142,13 +145,14 @@
 
         <p>요청 알림을 지원하는 버전에서 AI 연결을 쓰면 알림 전달에 필요한 기기별 푸시 토큰과 임의의 설치 식별자가 Cloudflare 중계 서버에 등록됩니다. AI의 연결 또는 자료 공유 요청이 발생할 때만 Google Firebase Cloud Messaging(FCM)을 이용해 일반 알림과 불투명한 연결 식별 신호를 보내며, 푸시에는 건강 기록, 메모, 그림, AI 연결 키가 포함되지 않습니다. Google은 국외에서 푸시 전달 정보를 처리할 수 있습니다. 연결 해제 또는 만료 시 해당 토큰 매핑을 제거합니다. 기기 알림을 끄거나 알림이 늦으면 앱에서 새로고침해 요청을 확인할 수 있습니다.</p>
         <h2>8. 데이터 보안</h2>
-        <p>건강 기록은 기기 내부에 저장됩니다. 외부 전송이 발생하는 항목은 날씨 표시를 위한 위치 좌표, 광고를 위한 광고 식별자와 관련 정보, 익명 이용 통계, 그리고 사용자가 「내 AI 에이전트 연결」에서 허용한 항목(7절)입니다. AI 연결의 공유 결과는 기기에서 암호화하며, 모든 전송에는 HTTPS를 사용합니다.</p>
+        <p>건강 기록은 기기 내부에 저장됩니다. 외부 전송이 발생하는 항목은 날씨 표시를 위한 위치 좌표, 광고를 위한 광고 식별자와 관련 정보, 앱 이용 통계와 선택한 AI 연결의 푸시 등록 정보, 그리고 사용자가 「내 AI 에이전트 연결」에서 허용한 항목(7절)입니다. AI 연결의 공유 결과는 기기에서 암호화하며, 모든 전송에는 HTTPS를 사용합니다.</p>
 
         <h2>9. 아동 개인정보</h2>
         <p>본 앱은 만 14세 미만 아동을 주 대상으로 하지 않습니다.</p>
 
         <h2>10. 방침 변경</h2>
         <p>본 방침이 변경되는 경우 본 페이지를 통해 변경 내용을 고지합니다. 2026년 12월 20일: 「내 AI 에이전트 연결」, 앱 이용 통계, 리포트·백업 형식, 일본어판을 반영했습니다.</p>
+        <p>2026년 12월 23일에 2.5.29부터의 선택적 AI 이용 통계와 요청 알림 처리 방식을 안내했습니다.</p>
 
         <h2>11. 문의</h2>
         <p>개인정보 처리에 관한 문의: <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></p>
@@ -160,7 +164,7 @@
         <div class="app-info">
             <div><strong>App:</strong> Tongda · <code>studio.leco.tongda</code></div>
             <div><strong>Developer:</strong> Leco · <strong>Contact:</strong> <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></div>
-            <div class="effective-date">Effective date: December 20, 2026 · Previous version: June 30, 2026</div>
+        <div class="effective-date">Updated December 23, 2026 · Previous notice December 20, 2026</div>
         </div>
 
         <p>Tongda is a mobile app for tracking and managing chronic pain. This policy explains what information Tongda processes and how it is protected. Tongda provides no account or cloud sync and stores your health records on your device. Only when you turn on "Connect my AI agents" (section 7) are the statistics and record summaries you allow sent off the device.</p>
@@ -176,7 +180,9 @@
         The free version uses <strong>Google AdMob</strong> (the Google Mobile Ads SDK) to show rewarded ads. In accordance with Google's policies, AdMob may automatically collect and use: <strong>the advertising ID (AAID), IP address, device information, app usage/interaction data, diagnostics, and approximate location</strong> (for advertising). No ads are shown after a Premium purchase.</p>
 
         <p><strong>App usage statistics</strong> <span class="share-badge">sent externally (analytics)</span><br>
-        To improve the app, Tongda sends anonymous usage events such as screens opened and buttons used to <strong>Google Firebase Analytics</strong>. For "Connect my AI agents" it also counts connection and sharing actions, their results, the type of AI connected and error categories. It never sends health information such as intensity, symptoms, body regions, notes or record dates, or connection credentials, and it is configured not to collect the advertising ID or use the data for ad personalization.</p>
+        Tongda uses Google’s <strong>Firebase Analytics</strong> to improve the app. Basic events include screen views, button taps, statistics tabs, and opening or exporting a report. Advertising ID collection and ad personalization signals are disabled for Analytics. Ad delivery is handled separately.</p>
+        <p>From Android 2.5.29, tapping Add no longer identifies the record type. <strong>Send AI connection usage stats</strong> in Settings is off by default. If enabled, it counts nine actions. These include opening the connection screen, starting, completing or failing a connection, disconnecting, earning or skipping an ad reward, canceling automatic sharing setup and tapping Premium. Only some actions include the type of AI or a predefined error category. Approval, refusal and automatic transfers are excluded. Earlier versions could include the record type and sharing actions.</p>
+        <p>You can turn this off at any time to stop logging new AI connection events. Basic events continue. This choice does not grant or change record sharing or request alerts. Google may process an app instance ID, app and device information, sessions, approximate region inferred from IP, and automatic purchase or ad events. Analytics excludes pain records, notes, photos, body maps, report contents and AI connection keys. Google may process these data outside your country. Event and user data follow the <a href="https://support.google.com/analytics/answer/7667196?hl=en">Google Analytics retention settings</a>. Aggregate reports may be kept longer.</p>
 
         <p><strong>Purchase information</strong><br>
         The Premium unlock (<code>premium_unlock</code>) in-app purchase is handled by <strong>Google Play</strong>. The app does not collect payment details and only receives your entitlement (purchased or not).</p>
@@ -194,7 +200,8 @@
         <table>
             <tr><th>Service</th><th>Purpose</th><th>Data sent</th></tr>
             <tr><td>Google AdMob</td><td>Ads (free version)</td><td>Ad ID, IP address, device info, app usage/diagnostics, approximate location</td></tr>
-            <tr><td>Google Firebase Analytics</td><td>Anonymous usage statistics</td><td>Usage events, app instance ID, device and app info (no health information)</td></tr>
+            <tr><td>Google Firebase Analytics</td><td>App usage statistics</td><td>Events, app instance ID, device and app data, approximate region</td></tr>
+            <tr><td>Google Firebase Cloud Messaging (FCM)</td><td>AI request alerts</td><td>Push registration token and opaque signal. No health content</td></tr>
             <tr><td>Open-Meteo</td><td>Weather display</td><td>Location coordinates (lat/lon)</td></tr>
             <tr><td>Google Play Billing</td><td>In-app purchase</td><td>Purchase transaction (handled by Google)</td></tr>
             <tr><td>Cloudflare, Inc.</td><td>AI connection relay (section 7, when used)</td><td>Connection data, request scope, encrypted shared result</td></tr>
@@ -208,7 +215,7 @@
             <li><strong>Location</strong> — show current weather (optional)</li>
             <li><strong>Notifications</strong> — record reminders, automatic AI sharing status</li>
             <li><strong>Exact alarm</strong> — deliver reminders at the scheduled time</li>
-            <li><strong>Foreground service (data sync)</strong> — while a connection with Premium automatic AI sharing runs, show a notification and answer its requests</li>
+            <li><strong>Foreground service (data sync)</strong> — from 2.5.27, a short notification is shown while processing an automatic sharing request.</li>
             <li><strong>Ad ID</strong> — serve ads</li>
         </ul>
 
@@ -227,7 +234,7 @@
         </ul>
         <p>Photos and attachments, GPS location, raw drawing coordinates and original diary entries are never sent. Memos are sent only when you allow them together with daily records.</p>
         <p><strong>Purpose, method and timing</strong><br>
-        So that the AI you choose can describe your diary statistics, each time the AI asks and you allow it, your device encrypts the result (AES-GCM) and sends it over HTTPS to the relay, which decrypts it once when the AI retrieves it. On the free plan you share the last 7 days including today, watching an ad and approving each request yourself. With Premium you can approve any period yourself, or turn on automatic sharing for a connection by agreeing to everything it covers; that connection then receives the items it requests without asking while the connection service is running and the screen is on and unlocked. When you connect, you give separate consent to processing sensitive (health) information and to transfer abroad.</p>
+        So that the AI you choose can describe your diary statistics, each time the AI asks and you allow it, your device encrypts the result (AES-GCM) and sends it over HTTPS to the relay, which decrypts it once when the AI retrieves it. On the free plan you share the last 7 days including today, approving each request yourself. A rewarded ad must be completed when available. If an ad is unavailable, approval is still required. With Premium you can approve any period yourself, or turn on automatic sharing for a connection by agreeing to everything it covers; that connection then receives the items it requests without asking while the connection service is running and the screen is on and unlocked. When you connect, you give separate consent to processing sensitive (health) information and to transfer abroad.</p>
         <p><strong>Retention</strong></p>
         <ul>
             <li>Requests are valid for 5 minutes.</li>
@@ -241,13 +248,14 @@
 
         <p>When you use an AI connection in a version that supports request alerts, a device push token and a random installation identifier are registered with the Cloudflare relay to deliver alerts. Only connection and sharing requests trigger Google Firebase Cloud Messaging (FCM), which carries a generic notice and an opaque connection hint. The push does not contain health records, notes, drawings or AI connection keys. Google may process delivery information outside your country. The token mapping is removed when a connection is disconnected or expires. You can disable device notifications and check requests in the app if alerts are unavailable or delayed.</p>
         <h2>8. Data Security</h2>
-        <p>Health records are stored on your device. Data sent off-device is limited to location coordinates (for weather), the advertising identifier and related information (for ads), anonymous usage statistics, and the items you allow in "Connect my AI agents" (section 7). Shared AI results are encrypted on your device, and all transfers use HTTPS.</p>
+        <p>Health records are stored on your device. Data sent off-device is limited to location coordinates (for weather), the advertising identifier and related information (for ads), app usage statistics, push registration data for AI connections you use, and the items you allow in "Connect my AI agents" (section 7). Shared AI results are encrypted on your device, and all transfers use HTTPS.</p>
 
         <h2>9. Children's Privacy</h2>
         <p>This app is not primarily directed at children under 14.</p>
 
         <h2>10. Changes to This Policy</h2>
         <p>If this policy changes, we will post the updated version on this page. December 20, 2026: added "Connect my AI agents", app usage statistics, the report and backup formats, and a Japanese version.</p>
+        <p>On December 23, 2026 we explained optional AI usage statistics from 2.5.29 and clarified how request alerts work.</p>
 
         <h2>11. Contact</h2>
         <p>For privacy inquiries: <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></p>
@@ -259,7 +267,7 @@
         <div class="app-info">
             <div><strong>アプリ：</strong> Tongda · <code>studio.leco.tongda</code></div>
             <div><strong>開発：</strong> Leco · <strong>お問い合わせ：</strong> <a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></div>
-            <div class="effective-date">施行日：2026年12月20日 · 旧版：2026年6月30日</div>
+        <div class="effective-date">2026年12月23日改定 · 旧版 2026年12月20日</div>
         </div>
 
         <p>Tongdaは慢性的な痛みを記録・管理するモバイルアプリです。本ポリシーでは、Tongdaが取り扱う情報とその保護方法を説明します。Tongdaはアカウントやクラウド同期を提供せず、健康記録は端末内に保存します。ご自身でオンにする「マイAIエージェント連携」（第7条）を使う場合に限り、許可した統計と記録の要約が端末の外に送られます。</p>
@@ -275,7 +283,9 @@
         無料版ではリワード広告を表示するため<strong>Google AdMob</strong>（Google Mobile Ads SDK）を使用します。AdMobはGoogleのポリシーに従い、<strong>広告識別子（AAID）、IPアドレス、端末情報、アプリの利用・操作データ、診断情報、おおよその位置</strong>（広告目的）を自動的に収集・利用する場合があります。プレミアムを購入すると広告は表示されません。</p>
 
         <p><strong>アプリの利用統計</strong> <span class="share-badge">外部送信（統計）</span><br>
-        アプリの改善のため、画面の表示やボタンの操作などの匿名の利用イベントを<strong>Google Firebase Analytics</strong>に送ります。「マイAIエージェント連携」では、連携・共有の操作とその結果、連携したAIの種類、エラーの分類も集計します。痛みの強度・症状・部位・メモ・記録日などの健康情報や接続の認証情報は送らず、広告識別子の収集や広告のパーソナライズに使わない設定にしています。</p>
+        アプリ改善のため、Googleの<strong>Firebase Analytics</strong>に画面表示、ボタン操作、統計タブの選択、レポートの表示・書き出しなどの基本イベントを送ります。利用統計では広告IDの収集と広告のパーソナライズ信号を無効にしています。広告配信は別に処理します。</p>
+        <p>Android 2.5.29以降、記録追加の操作で痛みと処置を区別しません。設定の<strong>AI連携の利用統計を送る</strong>は初期状態でオフです。オンにすると、連携画面の表示、接続開始・成功・失敗、接続解除、広告報酬の獲得・スキップ、自動共有の設定キャンセル、プレミアムボタンの9種類の操作を集計します。一部の操作にのみAIの種類や所定のエラー分類を付けます。記録共有の許可・拒否や自動送信の有無は送りません。旧バージョンでは記録の種類や共有操作を集計する場合がありました。</p>
+        <p>いつでもオフにでき、その時点から新しいAI連携イベントの記録が止まります。基本イベントの送信は続きます。この設定でAIへの記録共有の同意やリクエスト通知が変わることはありません。 GoogleはアプリインスタンスID、アプリ・端末情報、セッション、IPアドレスから推定したおおよその地域、購入や広告の自動イベントを処理する場合があります。痛みの記録、メモ、写真、体の図、レポートの内容、AI連携キーは利用統計に含めません。 Googleは国外でデータを処理する場合があります。イベントやユーザー単位のデータには<a href="https://support.google.com/analytics/answer/7667196?hl=ja">Google アナリティクスの保存設定</a>が適用されます。集計レポートはそれより長く残る場合があります。</p>
 
         <p><strong>購入情報</strong><br>
         プレミアムのロック解除（<code>premium_unlock</code>）のアプリ内購入は<strong>Google Play</strong>が処理します。支払い方法の情報はアプリでは収集せず、購入の有無（利用権）のみを受け取ります。</p>
@@ -293,7 +303,8 @@
         <table>
             <tr><th>サービス</th><th>目的</th><th>送信する情報</th></tr>
             <tr><td>Google AdMob</td><td>無料版の広告</td><td>広告ID・IPアドレス・端末情報・アプリの利用/診断データ・おおよその位置</td></tr>
-            <tr><td>Google Firebase Analytics</td><td>匿名の利用統計</td><td>利用イベント、アプリインスタンスID、端末・アプリ情報（健康情報を除く）</td></tr>
+            <tr><td>Google Firebase Analytics</td><td>アプリの利用統計</td><td>利用イベント、アプリインスタンスID、端末・アプリ情報、おおよその地域</td></tr>
+            <tr><td>Google Firebase Cloud Messaging (FCM)</td><td>AI連携のリクエスト通知</td><td>プッシュ登録トークンと不透明な識別信号。健康情報は含めません</td></tr>
             <tr><td>Open-Meteo</td><td>天気の表示</td><td>位置の座標（緯度・経度）</td></tr>
             <tr><td>Google Play 決済</td><td>アプリ内購入の処理</td><td>購入取引（Googleが処理）</td></tr>
             <tr><td>Cloudflare, Inc.</td><td>AI連携の中継（第7条、利用時）</td><td>接続情報、リクエストの範囲、暗号化された共有結果</td></tr>
@@ -307,7 +318,7 @@
             <li><strong>位置情報</strong> — 現在の天気の表示（任意）</li>
             <li><strong>通知</strong> — 記録のリマインダー、AI自動共有の動作表示</li>
             <li><strong>正確なアラーム</strong> — リマインダーを指定時刻に表示</li>
-            <li><strong>フォアグラウンドサービス（データ同期）</strong> — プレミアムのAI自動共有がオンの接続が動作している間、通知を表示してリクエストに応答</li>
+            <li><strong>フォアグラウンドサービス（データ同期）</strong> — 2.5.27以降、自動共有のリクエストを実際に処理する間だけ一時的に通知を表示します。</li>
             <li><strong>広告ID</strong> — 広告の表示</li>
         </ul>
 
@@ -326,7 +337,7 @@
         </ul>
         <p>写真・添付資料、GPSの位置情報、体の図の元の座標、日記の記録そのものは送りません。メモは日別の記録とあわせて許可した場合にだけ送ります。</p>
         <p><strong>目的・方法・時期</strong><br>
-        ご自身が選んだAIが記録の統計を説明できるよう、AIがリクエストしてご自身が許可するたびに、端末で結果を暗号化（AES-GCM）してHTTPSで中継サーバーに送り、AIが受け取る際に中継サーバーが一度だけ復号して渡します。無料版では今日を含む直近7日間の記録を、リクエストごとに広告を見てからご自身で許可します。プレミアムでは全期間をご自身で許可できるほか、接続ごとに自動共有をオンにして全体に同意した場合、その接続がリクエストした項目を、接続サービスが動作中で画面がオンかつロック解除のあいだ確認なしで送ります。連携の際には、要配慮個人情報（健康情報）の取り扱いと国外への移転について、それぞれ同意をいただきます。</p>
+        ご自身が選んだAIが記録の統計を説明できるよう、AIがリクエストしてご自身が許可するたびに、端末で結果を暗号化（AES-GCM）してHTTPSで中継サーバーに送り、AIが受け取る際に中継サーバーが一度だけ復号して渡します。無料版では今日を含む直近7日間の記録を、リクエストごとにご自身で許可します。広告を利用できる場合はリワード広告の完了が必要です。広告が利用できなくても許可の手順は残ります。プレミアムでは全期間をご自身で許可できるほか、接続ごとに自動共有をオンにして全体に同意した場合、その接続がリクエストした項目を、接続サービスが動作中で画面がオンかつロック解除のあいだ確認なしで送ります。連携の際には、要配慮個人情報（健康情報）の取り扱いと国外への移転について、それぞれ同意をいただきます。</p>
         <p><strong>保存期間</strong></p>
         <ul>
             <li>リクエスト：5分間有効です。</li>
@@ -340,13 +351,14 @@
 
         <p>リクエスト通知をサポートするバージョンでAI連携を利用すると、通知配信に必要な端末のプッシュトークンとランダムなインストール識別子がCloudflareの中継サーバーに登録されます。連携やデータ共有のリクエストが発生したときだけGoogle Firebase Cloud Messaging（FCM）で一般的な通知と不透明な接続識別用の信号を送ります。通知には健康記録、メモ、体の図、AI連携キーは含まれません。Googleは国外で配信情報を処理する場合があります。連携解除または有効期限切れの際にトークンの対応付けを削除します。端末の通知をオフにした場合や通知が遅れた場合でも、アプリを更新してリクエストを確認できます。</p>
         <h2>8. データのセキュリティ</h2>
-        <p>健康記録は端末内に保存されます。外部に送信されるのは、天気表示のための位置座標、広告のための広告識別子と関連情報、匿名の利用統計、そして「マイAIエージェント連携」で許可した項目（第7条）です。AI連携の共有結果は端末で暗号化し、すべての送信にHTTPSを使用します。</p>
+        <p>健康記録は端末内に保存されます。外部に送信されるのは、天気表示のための位置座標、広告のための広告識別子と関連情報、アプリの利用統計、選択したAI連携のプッシュ登録情報、そして「マイAIエージェント連携」で許可した項目（第7条）です。AI連携の共有結果は端末で暗号化し、すべての送信にHTTPSを使用します。</p>
 
         <h2>9. 子どものプライバシー</h2>
         <p>本アプリは14歳未満の子どもを主な対象としていません。</p>
 
         <h2>10. ポリシーの変更</h2>
         <p>本ポリシーを変更する場合は、このページでお知らせします。2026年12月20日：「マイAIエージェント連携」、アプリの利用統計、レポート・バックアップの形式、日本語版を追加しました。</p>
+        <p>2026年12月23日、2.5.29以降の任意のAI利用統計とリクエスト通知の仕組みを追記しました。</p>
 
         <h2>11. お問い合わせ</h2>
         <p>個人情報の取り扱いに関するお問い合わせ：<a href="mailto:leco.studio.dev@gmail.com">leco.studio.dev@gmail.com</a></p>
